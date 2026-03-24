@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Premium Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="overlay">
+        <h1>Master Your Exams Faster</h1>
+        <p>Everything you need in one place. Simple. Fast. Effective.</p>
+        <button onclick="scrollToPDF()">Get Started</button>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <div class="card">
+        <h2>⚡ Quick Learning</h2>
+        <p>Understand concepts faster with structured content.</p>
+    </div>
+
+    <div class="card">
+        <h2>📚 Smart Content</h2>
+        <p>Designed for easy understanding and revision.</p>
+    </div>
+
+    <div class="card">
+        <h2>🚀 Save Time</h2>
+        <p>Focus only on what matters for your exam.</p>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+    <h2>Start Learning Now</h2>
+    <button onclick="scrollToPDF()">View Content</button>
+</section>
+
+<!-- PDF VIEW -->
+<section id="pdf-section" class="pdf">
+    <iframe src="Android_Programs_2_3_4_6_7_10.pdf"></iframe>
+</section>
+
+<script>
+function scrollToPDF() {
+    document.getElementById("pdf-section").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
